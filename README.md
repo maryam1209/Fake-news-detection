@@ -1,28 +1,64 @@
-# 🚨 Fake News Detection 
+Fake News Detection Pipeline
+Project Overview
+Complete NLP pipeline for detecting fake news using machine learning. Helps media organizations classify news as real or fake with 99.5% accuracy.
 
-[![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)
-[![Machine Learning](https://img.shields.io/badge/ML-NLP-green)](https://scikit-learn.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Accuracy: 99.5%](https://img.shields.io/badge/Accuracy-99.5%25-brightgreen)]()
+Real-World Use Case: Media Fact-Checking Organizations combat misinformation at scale.
 
-A complete NLP pipeline for automated fake news classification, achieving **99.5% accuracy** to help media organizations combat misinformation.
-
-## 📋 Overview
-
-**Problem**: Media organizations struggle with manual fact-checking of online content.
-**Solution**: Automated system that classifies news articles as real or fake with high accuracy.
-**Impact**: Enables rapid verification at scale for journalists and fact-checkers.
-
-## 🚀 Quick Start
-
-### Installation
-```bash
-# 1. Clone repository
-git clone https://github.com/yourusername/fake-news-detection.git
+Quick Start
+Installation
+text
+git clone https://github.com/username/fake-news-detection.git
 cd fake-news-detection
-
-# 2. Install dependencies
 pip install -r requirements.txt
-
-# 3. Download NLTK data
 python -c "import nltk; nltk.download('punkt stopwords wordnet')"
+Run Pipeline
+Execute fake_news_detection.ipynb or run the complete Python code.
+
+Dataset
+Source: Kaggle Fake and Real News Dataset (44,898 articles)
+
+Classes: Real News (1) vs Fake News (0)
+
+Features: Title, Text, Subject, Date
+
+Balance: 50/50 split
+
+Pipeline Architecture
+Data Preprocessing
+
+Text cleaning (lowercase, URL removal)
+
+Tokenization & stopword removal
+
+Lemmatization
+
+Result: 30-40% text reduction
+
+Feature Engineering
+
+Bag-of-Words: 5,000 dimensions
+
+TF-IDF: 5,000 dimensions
+
+Word2Vec: 100 dimensions
+
+Models Implemented
+
+Multinomial Naive Bayes (Generative)
+
+Logistic Regression (Discriminative)
+
+Linear SVM (Discriminative)
+
+Results
+Performance
+Model	Accuracy	F1-Score	Training Time
+Logistic Regression (BoW)	99.52%	99.50%	1.71s
+Linear SVM (TF-IDF)	99.40%	99.37%	2.03s
+Naive Bayes (TF-IDF)	94.09%	93.82%	0.03s
+Key Findings
+Discriminative models outperform generative (99.5% vs 94%)
+
+Bag-of-Words works best for this task
+
+Naive Bayes is 50x faster but less accurate
