@@ -6,11 +6,17 @@ Real-World Use Case: Media organizations need automated tools for fact-checking.
 
 🚀 Quick Start
 Installation
+
 bash
+
 git clone https://github.com/username/fake-news-detection.git
+
 cd fake-news-detection
+
 pip install -r requirements.txt
+
 python -c "import nltk; nltk.download('punkt stopwords wordnet')"
+
 Dataset
 Download from Kaggle:
 
