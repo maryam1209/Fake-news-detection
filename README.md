@@ -1,10 +1,12 @@
 Fake News Detection Pipeline
-📋 Project Overview
+
+Project Overview
+
 Complete NLP pipeline for detecting fake news articles using machine learning. Achieves 99.52% accuracy to help media organizations combat misinformation.
 
 Real-World Use Case: Media organizations need automated tools for fact-checking.
 
-🚀 Quick Start
+Quick Start
 Installation
 
 bash
@@ -61,7 +63,7 @@ Bag-of-Words works best for this task
 
 Trade-off: Naive Bayes is 50x faster but less accurate
 
-🎯 Recommendations
+Recommendations
 For Media Organizations:
 High-accuracy verification: Logistic Regression + BoW (99.52%)
 
